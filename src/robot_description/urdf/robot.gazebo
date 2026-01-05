@@ -1,0 +1,109 @@
+<?xml version="1.0"?>
+<robot name="robot" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <!-- ===================== -->
+  <!-- Common material color -->
+  <!-- ===================== -->
+  <xacro:property name="body_color" value="Gazebo/Silver"/>
+
+  <!-- ===================== -->
+  <!-- Diff Drive Plugin     -->
+  <!-- Gazebo Harmonic ONLY  -->
+  <!-- ===================== -->
+  <gazebo>
+    <plugin
+      filename="gz-sim-diff-drive-system"
+      name="gz::sim::systems::DiffDrive">
+
+      <!-- Joint names (MUST match URDF) -->
+      <left_joint>left_wheel_joint</left_joint>
+      <right_joint>right_wheel_joint</right_joint>
+
+      <!-- Robot geometry -->
+      <wheel_separation>0.20</wheel_separation>
+      <wheel_radius>0.05</wheel_radius>
+
+      <!-- Topics -->
+      <topic>/cmd_vel</topic>
+      <odometry_topic>/odom</odometry_topic>
+      <tf_topic>/tf</tf_topic>
+
+      <!-- Frames -->
+      <frame_id>base_footprint</frame_id>
+      <odom_frame>odom</odom_frame>
+
+      <!-- Motion limits -->
+      <max_linear_velocity>2.0</max_linear_velocity>
+      <max_angular_velocity>3.0</max_angular_velocity>
+
+    </plugin>
+
+    <!-- Joint State Publisher -->
+    <plugin filename="gz-sim-joint-state-publisher-system"
+      name="gz::sim::systems::JointStatePublisher">
+      <topic>joint_states</topic>
+    </plugin>
+  </gazebo>
+
+  <!-- ===================== -->
+  <!-- Base link properties  -->
+  <!-- ===================== -->
+  <gazebo reference="base_link">
+    <material>${body_color}</material>
+    <mu1>0.6</mu1>
+    <mu2>0.6</mu2>
+    <selfCollide>false</selfCollide>
+    <gravity>true</gravity>
+  </gazebo>
+
+  <!-- ===================== -->
+  <!-- Right wheel           -->
+  <!-- ===================== -->
+  <gazebo reference="right_wheel_1">
+    <material>${body_color}</material>
+    <mu1>1.0</mu1>
+    <mu2>1.0</mu2>
+    <selfCollide>false</selfCollide>
+  </gazebo>
+
+  <!-- ===================== -->
+  <!-- Left wheel            -->
+  <!-- ===================== -->
+  <gazebo reference="left_wheel_1">
+    <material>${body_color}</material>
+    <mu1>1.0</mu1>
+    <mu2>1.0</mu2>
+    <selfCollide>false</selfCollide>
+  </gazebo>
+
+  <!-- ===================== -->
+  <!-- Lidar (static sensor) -->
+  <!-- ===================== -->
+  <gazebo reference="lidar_1">
+    <material>${body_color}</material>
+    <selfCollide>false</selfCollide>
+    <sensor name="lidar" type="gpu_lidar">
+      <always_on>true</always_on>
+      <visualize>true</visualize>
+      <update_rate>10</update_rate>
+      <topic>scan</topic>
+      <gz_frame_id>lidar_1</gz_frame_id>
+      <ray>
+        <scan>
+          <horizontal>
+            <samples>360</samples>
+            <resolution>1</resolution>
+            <min_angle>-3.14</min_angle>
+            <max_angle>3.14</max_angle>
+          </horizontal>
+        </scan>
+        <range>
+          <min>0.10</min>
+          <max>10.0</max>
+          <resolution>0.01</resolution>
+        </range>
+      </ray>
+    </sensor>
+  </gazebo>
+
+</robot>

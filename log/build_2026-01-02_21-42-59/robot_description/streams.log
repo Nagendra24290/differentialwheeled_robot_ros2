@@ -1,0 +1,75 @@
+[0.009s] Invoking command in '/home/nagendra/robotmobile_ws/build/robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/nagendra/robotmobile_ws/src/robot_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/nagendra/robotmobile_ws/install/robot_description
+[0.059s] -- The C compiler identification is GNU 13.3.0
+[0.095s] -- The CXX compiler identification is GNU 13.3.0
+[0.106s] -- Detecting C compiler ABI info
+[0.165s] -- Detecting C compiler ABI info - done
+[0.172s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.172s] -- Detecting C compile features
+[0.172s] -- Detecting C compile features - done
+[0.178s] -- Detecting CXX compiler ABI info
+[0.243s] -- Detecting CXX compiler ABI info - done
+[0.249s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.249s] -- Detecting CXX compile features
+[0.250s] -- Detecting CXX compile features - done
+[0.253s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.355s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.404s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.500s] -- Configuring done (0.5s)
+[0.502s] -- Generating done (0.0s)
+[0.503s] -- Build files have been written to: /home/nagendra/robotmobile_ws/build/robot_description
+[0.506s] Invoked command in '/home/nagendra/robotmobile_ws/build/robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/nagendra/robotmobile_ws/src/robot_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/nagendra/robotmobile_ws/install/robot_description
+[0.507s] Invoking command in '/home/nagendra/robotmobile_ws/build/robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/nagendra/robotmobile_ws/build/robot_description -- -j12 -l12
+[0.533s] Invoked command in '/home/nagendra/robotmobile_ws/build/robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/nagendra/robotmobile_ws/build/robot_description -- -j12 -l12
+[0.540s] Invoking command in '/home/nagendra/robotmobile_ws/build/robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/nagendra/robotmobile_ws/build/robot_description
+[0.545s] -- Install configuration: ""
+[0.545s] -- Execute custom install script
+[0.546s] -- Symlinking: /home/nagendra/robotmobile_ws/install/robot_description/share/robot_description/urdf/materials.xacro
+[0.552s] -- Symlinking: /home/nagendra/robotmobile_ws/install/robot_description/share/robot_description/urdf/robot.gazebo
+[0.558s] -- Symlinking: /home/nagendra/robotmobile_ws/install/robot_description/share/robot_description/urdf/robot.trans
+[0.563s] -- Symlinking: /home/nagendra/robotmobile_ws/install/robot_description/share/robot_description/urdf/robot.urdf
+[0.569s] -- Symlinking: /home/nagendra/robotmobile_ws/install/robot_description/share/robot_description/urdf/robot.xacro
+[0.575s] -- Symlinking: /home/nagendra/robotmobile_ws/install/robot_description/share/robot_description/meshes/base_link.stl
+[0.581s] -- Symlinking: /home/nagendra/robotmobile_ws/install/robot_description/share/robot_description/meshes/left_wheel_1.stl
+[0.587s] -- Symlinking: /home/nagendra/robotmobile_ws/install/robot_description/share/robot_description/meshes/lidar_1.stl
+[0.593s] -- Symlinking: /home/nagendra/robotmobile_ws/install/robot_description/share/robot_description/meshes/right_wheel_1.stl
+[0.599s] -- Symlinking: /home/nagendra/robotmobile_ws/install/robot_description/share/robot_description/launch/controller.launch
+[0.605s] -- Symlinking: /home/nagendra/robotmobile_ws/install/robot_description/share/robot_description/launch/controller.yaml
+[0.611s] -- Symlinking: /home/nagendra/robotmobile_ws/install/robot_description/share/robot_description/launch/display.launch
+[0.617s] -- Symlinking: /home/nagendra/robotmobile_ws/install/robot_description/share/robot_description/launch/display.launch.py
+[0.623s] -- Symlinking: /home/nagendra/robotmobile_ws/install/robot_description/share/robot_description/launch/gazebo.launch
+[0.628s] -- Symlinking: /home/nagendra/robotmobile_ws/install/robot_description/share/robot_description/launch/spawn_gazebo.launch.py
+[0.634s] -- Symlinking: /home/nagendra/robotmobile_ws/install/robot_description/share/robot_description/launch/urdf.rviz
+[0.641s] -- Symlinking: /home/nagendra/robotmobile_ws/install/robot_description/share/robot_description/rviz/display.rviz
+[0.647s] -- Up-to-date symlink: /home/nagendra/robotmobile_ws/install/robot_description/share/robot_description/launch/controller.launch
+[0.647s] -- Up-to-date symlink: /home/nagendra/robotmobile_ws/install/robot_description/share/robot_description/launch/controller.yaml
+[0.647s] -- Up-to-date symlink: /home/nagendra/robotmobile_ws/install/robot_description/share/robot_description/launch/display.launch
+[0.647s] -- Up-to-date symlink: /home/nagendra/robotmobile_ws/install/robot_description/share/robot_description/launch/display.launch.py
+[0.647s] -- Up-to-date symlink: /home/nagendra/robotmobile_ws/install/robot_description/share/robot_description/launch/gazebo.launch
+[0.647s] -- Up-to-date symlink: /home/nagendra/robotmobile_ws/install/robot_description/share/robot_description/launch/spawn_gazebo.launch.py
+[0.647s] -- Up-to-date symlink: /home/nagendra/robotmobile_ws/install/robot_description/share/robot_description/launch/urdf.rviz
+[0.647s] -- Up-to-date symlink: /home/nagendra/robotmobile_ws/install/robot_description/share/robot_description/urdf/materials.xacro
+[0.647s] -- Up-to-date symlink: /home/nagendra/robotmobile_ws/install/robot_description/share/robot_description/urdf/robot.gazebo
+[0.647s] -- Up-to-date symlink: /home/nagendra/robotmobile_ws/install/robot_description/share/robot_description/urdf/robot.trans
+[0.647s] -- Up-to-date symlink: /home/nagendra/robotmobile_ws/install/robot_description/share/robot_description/urdf/robot.urdf
+[0.647s] -- Up-to-date symlink: /home/nagendra/robotmobile_ws/install/robot_description/share/robot_description/urdf/robot.xacro
+[0.647s] -- Up-to-date symlink: /home/nagendra/robotmobile_ws/install/robot_description/share/robot_description/meshes/base_link.stl
+[0.647s] -- Up-to-date symlink: /home/nagendra/robotmobile_ws/install/robot_description/share/robot_description/meshes/left_wheel_1.stl
+[0.648s] -- Up-to-date symlink: /home/nagendra/robotmobile_ws/install/robot_description/share/robot_description/meshes/lidar_1.stl
+[0.648s] -- Up-to-date symlink: /home/nagendra/robotmobile_ws/install/robot_description/share/robot_description/meshes/right_wheel_1.stl
+[0.648s] -- Up-to-date symlink: /home/nagendra/robotmobile_ws/install/robot_description/share/robot_description/rviz/display.rviz
+[0.648s] -- Symlinking: /home/nagendra/robotmobile_ws/install/robot_description/share/ament_index/resource_index/package_run_dependencies/robot_description
+[0.654s] -- Symlinking: /home/nagendra/robotmobile_ws/install/robot_description/share/ament_index/resource_index/parent_prefix_path/robot_description
+[0.660s] -- Symlinking: /home/nagendra/robotmobile_ws/install/robot_description/share/robot_description/environment/ament_prefix_path.sh
+[0.665s] -- Symlinking: /home/nagendra/robotmobile_ws/install/robot_description/share/robot_description/environment/ament_prefix_path.dsv
+[0.671s] -- Symlinking: /home/nagendra/robotmobile_ws/install/robot_description/share/robot_description/environment/path.sh
+[0.677s] -- Symlinking: /home/nagendra/robotmobile_ws/install/robot_description/share/robot_description/environment/path.dsv
+[0.684s] -- Symlinking: /home/nagendra/robotmobile_ws/install/robot_description/share/robot_description/local_setup.bash
+[0.690s] -- Symlinking: /home/nagendra/robotmobile_ws/install/robot_description/share/robot_description/local_setup.sh
+[0.697s] -- Symlinking: /home/nagendra/robotmobile_ws/install/robot_description/share/robot_description/local_setup.zsh
+[0.703s] -- Symlinking: /home/nagendra/robotmobile_ws/install/robot_description/share/robot_description/local_setup.dsv
+[0.709s] -- Symlinking: /home/nagendra/robotmobile_ws/install/robot_description/share/robot_description/package.dsv
+[0.716s] -- Symlinking: /home/nagendra/robotmobile_ws/install/robot_description/share/ament_index/resource_index/packages/robot_description
+[0.722s] -- Symlinking: /home/nagendra/robotmobile_ws/install/robot_description/share/robot_description/cmake/robot_descriptionConfig.cmake
+[0.728s] -- Symlinking: /home/nagendra/robotmobile_ws/install/robot_description/share/robot_description/cmake/robot_descriptionConfig-version.cmake
+[0.735s] -- Symlinking: /home/nagendra/robotmobile_ws/install/robot_description/share/robot_description/package.xml
+[0.742s] Invoked command in '/home/nagendra/robotmobile_ws/build/robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/nagendra/robotmobile_ws/build/robot_description
